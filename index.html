@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA - AI Unified Response Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-black text-gray-300 font-poppins">
+
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#home" class="flex items-center space-x-2">
+                <img src="https://r2.flowith.net/files/2b2bff10-9884-4ad9-afe9-90b8cd602ac9/KQX9Z-Gemini_Generated_Image_74q2ga74q2ga74q2@1024x1024.png" alt="AURA Logo" class="h-10 w-10">
+                <span class="text-2xl font-bold text-white">AURA</span>
+            </a>
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#overview" class="nav-link">Overview</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#why-aura" class="nav-link">Why AURA</a>
+                <a href="#usage" class="nav-link">Usage</a>
+                <a href="#download" class="nav-link">Download</a>
+                <a href="#contact" class="nav-link">Support</a>
+            </div>
+             <a href="#download" class="md:hidden primary-btn">Download</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative min-h-screen flex items-center justify-center text-center overflow-hidden">
+            <div class="absolute inset-0 bg-grid-pattern opacity-20"></div>
+            <div class="absolute inset-0 bg-radial-gradient"></div>
+            <div class="relative z-10 p-6">
+                <img src="https://r2.flowith.net/files/2b2bff10-9884-4ad9-afe9-90b8cd602ac9/KQX9Z-Gemini_Generated_Image_74q2ga74q2ga74q2@1024x1024.png" alt="AURA Logo" class="mx-auto mb-8 w-40 h-40 md:w-52 md:h-52 animate-float">
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">AURA – AI Unified Response Assistant</h1>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-10">The AI Unified Response Assistant that Listens, Learns, and Acts for You.</p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#download" class="primary-btn text-lg">
+                        <i data-lucide="download-cloud" class="w-5 h-5 mr-2"></i>
+                        Download Now
+                    </a>
+                    <a href="#overview" class="secondary-btn text-lg">
+                        Learn More
+                    </a>
+                </div>
+                <p class="mt-6 text-sm text-gray-500">Windows 10 / 11 (64-bit)</p>
+            </div>
+        </section>
+
+        <div class="container mx-auto px-6 py-20 space-y-28">
+
+            <!-- Overview Section -->
+            <section id="overview" class="scroll-target">
+                <h2 class="section-title">🧠 Overview</h2>
+                <div class="max-w-4xl mx-auto text-center space-y-4 text-gray-300 leading-relaxed">
+                    <p>AURA (AI Unified Response Assistant) is an advanced AI-powered desktop voice assistant designed to make your computer interaction effortless, intelligent, and personalized.</p>
+                    <p>Developed by Abujar Nadaf (YZ Service Limited), KBPCOES, Satara, Maharashtra, India, AURA represents the next generation of smart automation — combining natural conversation, offline reliability, and total system control in one unified experience.</p>
+                    <p>Unlike typical cloud-based assistants, AURA is built for speed, privacy, and offline performance, ensuring smooth operation even without internet access.</p>
+                </div>
+            </section>
+
+            <!-- Key Features Section -->
+            <section id="features" class="scroll-target">
+                <h2 class="section-title">🚀 Key Features</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="feature-card">
+                        <i data-lucide="mic" class="feature-icon"></i>
+                        <h3 class="feature-title">Voice-Powered Control</h3>
+                        <p class="feature-description">Control your entire desktop using natural speech. Supports over 100+ intelligent voice commands. (e.g., "Open Chrome", "Find file report.txt", "Presentation Mode", "Turn on study mode").</p>
+                    </div>
+                    <div class="feature-card">
+                        <i data-lucide="wifi-off" class="feature-icon"></i>
+                        <h3 class="feature-title">Offline + Online Hybrid Recognition</h3>
+                        <p class="feature-description">Primary Engine: Google Speech Recognition (99% accuracy online). Backup Engine: CMU Sphinx (offline operation). Automatically switches for consistent performance.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i data-lucide="sliders-horizontal" class="feature-icon"></i>
+                        <h3 class="feature-title">Smart Automation</h3>
+                        <p class="feature-description">Integrated system control and productivity tools, including: File management, workflow automation, security, accessibility features, and custom "WOW" features.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i data-lucide="cpu" class="feature-icon"></i>
+                        <h3 class="feature-title">Backend Intelligence</h3>
+                        <p class="feature-description">Modular architecture powered by Python. Uses advanced threading and event-driven logic for crash-free operation. Command routing system.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i data-lucide="shield-check" class="feature-icon"></i>
+                        <h3 class="feature-title">Privacy by Design</h3>
+                        <p class="feature-description">100% offline capability with no data transmission. Transparent microphone state and local-only data processing. "Delete all" option.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i data-lucide="layout-template" class="feature-icon"></i>
+                        <h3 class="feature-title">Modern UI Experience</h3>
+                        <p class="feature-description">Built using PyQt5 with a dynamic, adaptive design. Resizes intelligently (like ChatGPT). Real-time feedback indicators.</p>
+                    </div>
+                     <div class="feature-card md:col-span-2 lg:col-span-1">
+                        <i data-lucide="zap" class="feature-icon"></i>
+                        <h3 class="feature-title">Stable, Crash-Free Performance</h3>
+                        <p class="feature-description">Advanced multi-threading engine prevents UI freeze. Auto-recovery from errors. Designed for continuous use.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Dual Section Wrapper -->
+            <div class="grid lg:grid-cols-5 gap-12 items-start">
+                <!-- System Requirements -->
+                <section id="requirements" class="lg:col-span-3 scroll-target">
+                    <h2 class="section-title">🧰 System Requirements</h2>
+                    <div class="tech-card overflow-x-auto">
+                        <table class="w-full text-left">
+                            <thead>
+                                <tr class="border-b border-gray-700">
+                                    <th class="p-4">Component</th>
+                                    <th class="p-4">Requirement</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-b border-gray-800"><td class="p-4">OS</td><td class="p-4">Windows 10 / 11 (64-bit)</td></tr>
+                                <tr class="border-b border-gray-800"><td class="p-4">Processor</td><td class="p-4">Intel i5 (or equivalent) or higher</td></tr>
+                                <tr class="border-b border-gray-800"><td class="p-4">RAM</td><td class="p-4">Minimum 8 GB (16 GB recommended)</td></tr>
+                                <tr class="border-b border-gray-800"><td class="p-4">Storage</td><td class="p-4">1 GB free disk space</td></tr>
+                                <tr class="border-b border-gray-800"><td class="p-4">Microphone</td><td class="p-4">Required for voice recognition</td></tr>
+                                <tr><td class="p-4">Python (Dev Mode)</td><td class="p-4">Version 3.11+</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+                
+                <!-- Technology Stack -->
+                <section id="tech-stack" class="lg:col-span-2 scroll-target">
+                    <h2 class="section-title">⚡ Technology Stack</h2>
+                    <div class="tech-card p-6">
+                        <ul class="space-y-3">
+                            <li class="tech-item"><span>Programming Language:</span> Python</li>
+                            <li class="tech-item"><span>Frontend Framework:</span> PyQt5 (custom UI)</li>
+                            <li class="tech-item"><span>Voice Recognition:</span> Google Speech API + CMU Sphinx</li>
+                            <li class="tech-item"><span>Text-to-Speech:</span> pyttsx3</li>
+                            <li class="tech-item"><span>Automation Libraries:</span> pyautogui, psutil</li>
+                            <li class="tech-item"><span>Error Handling:</span> Thread-safe exception recovery</li>
+                            <li class="tech-item"><span>Build System:</span> Custom Windows EXE Installer</li>
+                            <li class="tech-item"><span>Database/Logs:</span> Local file-based storage</li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Download AURA Section -->
+            <section id="download" class="scroll-target text-center">
+                 <h2 class="section-title">📦 Download AURA</h2>
+                 <div class="tech-card max-w-2xl mx-auto p-8">
+                     <p class="text-lg font-semibold text-white">Latest Version: <span class="text-accent-red">v2.0</span> (Stable Release)</p>
+                     <p class="text-gray-400 mt-2">Installer: ~50 MB | Portable: ~45 MB</p>
+                     <p class="text-gray-400">Compatibility: Windows 10 / 11 (64-bit)</p>
+                     <p class="text-gray-500 text-sm mt-4">Developer: Abujar Nadaf (YZ Service Limited)<br>Organization: KBPCOES, Satara, Maharashtra, India</p>
+
+                     <div class="my-8 flex flex-col sm:flex-row items-center justify-center gap-4">
+                        <a href="#contact" class="primary-btn">
+                            <i data-lucide="download-cloud" class="w-5 h-5 mr-2"></i>
+                            🔽 Download Now
+                        </a>
+                        <a href="downloads/AURA_User_Guide.html" class="secondary-btn" target="_blank">
+                            <i data-lucide="file-text" class="w-5 h-5 mr-2"></i>
+                            📖 User Guide (HTML)
+                        </a>
+                     </div>
+                     <div class="flex justify-center mt-4">
+                        <p class="text-gray-400 text-sm">Contact us for download links</p>
+                     </div>
+                     <p class="text-gray-300">Install AURA – AI Unified Response Assistant and experience the future of intelligent desktop automation.</p>
+                     <p class="text-xs text-neon-green mt-2">✅ Ready for download! Choose installer for full setup or portable for no-install usage.</p>
+                 </div>
+            </section>
+            
+            <!-- Why Choose AURA Section -->
+            <section id="why-aura" class="scroll-target">
+                <h2 class="section-title">🧭 Why Choose AURA?</h2>
+                <div class="tech-card max-w-4xl mx-auto overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="border-b-2 border-neon-green">
+                                <th class="p-4 text-white">Feature</th>
+                                <th class="p-4 text-white">AURA Advantage</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-800">
+                                <td class="p-4 font-medium">Works Offline</td>
+                                <td class="p-4">Full functionality even without internet.</td>
+                            </tr>
+                            <tr class="border-b border-gray-800">
+                                <td class="p-4 font-medium">Privacy First</td>
+                                <td class="p-4">Data never leaves your system. No cloud dependency.</td>
+                            </tr>
+                            <tr class="border-b border-gray-800">
+                                <td class="p-4 font-medium">Fast Response</td>
+                                <td class="p-4"><span class="text-accent-red font-bold">Sub-2 second</span> voice command execution.</td>
+                            </tr>
+                            <tr class="border-b border-gray-800">
+                                <td class="p-4 font-medium">Smart Understanding</td>
+                                <td class="p-4">Context-aware natural speech processing.</td>
+                            </tr>
+                            <tr class="border-b border-gray-800">
+                                <td class="p-4 font-medium">Professional Design</td>
+                                <td class="p-4">Adaptive UI with real-time visual feedback.</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-medium">Local Automation</td>
+                                <td class="p-4">True desktop control — not just chat replies.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+             <!-- Usage Modes -->
+            <section id="usage" class="scroll-target">
+                <h2 class="section-title">🎮 USAGE MODES</h2>
+                <div class="grid md:grid-cols-3 gap-8 text-center">
+                    <div class="usage-card">
+                        <i data-lucide="mic" class="h-12 w-12 mx-auto mb-4 text-neon-green"></i>
+                        <h3 class="text-xl font-semibold text-white mb-2">Single Listen Mode</h3>
+                        <p class="text-gray-400">Click the listening button, 7-second window, perfect for occasional commands.</p>
+                    </div>
+                    <div class="usage-card recommended">
+                        <span class="recommended-badge">Recommended</span>
+                        <i data-lucide="rotate-cw" class="h-12 w-12 mx-auto mb-4 text-neon-green"></i>
+                        <h3 class="text-xl font-semibold text-white mb-2">Continuous Mode</h3>
+                        <p class="text-gray-400">Click "🔄 Continuous," automatic listening every 4 seconds, hands-free operation. Click "🛑 Stop Continuous" to disable.</p>
+                    </div>
+                    <div class="usage-card">
+                        <i data-lucide="keyboard" class="h-12 w-12 mx-auto mb-4 text-neon-green"></i>
+                        <h3 class="text-xl font-semibold text-white mb-2">Text Input Mode</h3>
+                        <p class="text-gray-400">Type commands directly, all voice commands work via text, useful when mic unavailable.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Command Reference Summary -->
+            <section id="command-summary" class="scroll-target">
+                <h2 class="section-title">🎯 COMMAND CATEGORIES SUMMARY</h2>
+                <div class="tech-card max-w-4xl mx-auto overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="border-b-2 border-neon-green">
+                                <th class="p-4 text-white">Category</th>
+                                <th class="p-4 text-white">Count</th>
+                                <th class="p-4 text-white">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-800"><td class="p-4 font-medium">Basic Interaction</td><td class="p-4">3</td><td class="p-4 text-neon-green">✅ Working</td></tr>
+                            <tr class="border-b border-gray-800"><td class="p-4 font-medium">System Control</td><td class="p-4">15+</td><td class="p-4 text-neon-green">✅ Working</td></tr>
+                            <tr class="border-b border-gray-800"><td class="p-4 font-medium">File Management</td><td class="p-4">10+</td><td class="p-4 text-neon-green">✅ Working</td></tr>
+                            <tr class="border-b border-gray-800"><td class="p-4 font-medium">AI Learning</td><td class="p-4">5+</td><td class="p-4 text-neon-green">✅ Working</td></tr>
+                            <tr class="border-b border-gray-800"><td class="p-4 font-medium">Web & Automation</td><td class="p-4">20+</td><td class="p-4 text-neon-green">✅ Working</td></tr>
+                            <tr><td class="p-4 font-bold text-white">TOTAL</td><td class="p-4 font-bold text-white">100+</td><td class="p-4 font-bold text-neon-green">✅ ALL WORKING</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Quick Demo Sequence -->
+            <section id="demo" class="scroll-target text-center">
+                <h2 class="section-title">🚀 QUICK DEMO SEQUENCE (5 minutes)</h2>
+                <div class="tech-card max-w-2xl mx-auto p-8">
+                    <ol class="demo-list">
+                        <li>System greeting: <code>Hello AURA</code></li>
+                        <li>Intelligent file search: <code>Find file named notepad</code></li>
+                        <li>AI learning: <code>Teach AURA when I say demo mode open calculator</code></li>
+                        <li>Execute learned command: <code>Demo mode</code></li>
+                        <li>System monitoring: <code>System status</code></li>
+                        <li>Screenshot functionality: <code>Take screenshot</code></li>
+                        <li>Voice typing: <code>Type this is amazing</code></li>
+                        <li>Clean exit: <code>Close program</code></li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="scroll-target text-center">
+                <h2 class="section-title">📞 Support & Contact</h2>
+                <p class="max-w-xl mx-auto mb-8">Need help or want to report an issue? Reach out to us.</p>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-8">
+                    <a href="mailto:support@yzservicelimited.com" class="contact-link">
+                        <i data-lucide="mail" class="w-6 h-6 mr-3"></i>
+                        support@yzservicelimited.com
+                    </a>
+                     <a href="http://www.aura-ai.in" target="_blank" class="contact-link">
+                        <i data-lucide="globe" class="w-6 h-6 mr-3"></i>
+                        www.aura-ai.in
+                    </a>
+                </div>
+                <div class="mt-8 text-gray-500">
+                    <p>Developer: Abujar Nadaf (YZ Service Limited)</p>
+                    <p>Location: KBPCOES, Satara, Maharashtra, India</p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+    
+    <footer class="bg-gray-900/50 border-t border-gray-800 py-8 text-center">
+        <div class="container mx-auto px-6">
+            <p class="text-gray-400">&copy; 2025 AURA - YZ Service Limited. All rights reserved.</p>
+            <p class="text-sm text-gray-600 mt-2">Developed by Abujar Nadaf</p>
+        </div>
+    </footer>
+
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script type="module" src="https://esm.run/framer-motion@11.2.10"></script>
+    <script type="module" src="script.js"></script>
+</body>
+</html>
